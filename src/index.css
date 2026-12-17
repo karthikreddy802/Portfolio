@@ -360,7 +360,7 @@ img {
   display: flex;
   gap: 0.18em;
   font-weight: 800;
-  font-size: clamp(4.2rem, 14vw, 10.5rem);
+  font-size: min(9.6rem, calc((100vw - 2 * var(--gutter)) / 7.2));
   line-height: 1;
   letter-spacing: -0.03em;
   white-space: nowrap;
@@ -994,7 +994,7 @@ img {
     margin: 2rem auto 0;
   }
   .hero-name {
-    font-size: min(11.5vw, 6rem);
+    font-size: min(6rem, calc((100vw - 2 * var(--gutter)) / 7.2));
     bottom: -0.14em;
   }
 
