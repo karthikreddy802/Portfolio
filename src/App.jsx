@@ -13,7 +13,7 @@ const PROFILE = {
   title: 'AI Developer',
   subtitle: '& Full Stack Developer',
   intro:
-    'Hi! I’m Karthik, an AI Developer at Mphasis building VERINUM, an AI-powered financial audit workspace. I enjoy turning real problems into clean, secure web applications.',
+    'Hi! I’m Karthik, an AI Developer at Synycs Group building VERINUM, an AI-powered financial audit workspace. I enjoy turning real problems into clean, secure web applications.',
   email: 'karthikreddybodapati@gmail.com',
   phone: '+91 7207120349',
   location: 'Guntur, Andhra Pradesh',
@@ -26,14 +26,14 @@ const PROFILE = {
 };
 
 const ABOUT =
-  'I’m a full stack and AI developer with 2+ years of hands-on experience in Python, Django REST Framework, FastAPI, React.js, SQL, Docker and AWS. At Mphasis I work on VERINUM, building role-based dashboards, access control, the Evidence Graph and database-backed financial metrics. Before that I built an LMS portal for SSSIT Computer Education, and I’ve led academic and placement platforms from idea to production.';
+  'I’m a full stack and AI developer with 2+ years of hands-on experience in Python, Django REST Framework, FastAPI, React.js, SQL, Docker and AWS. At Synycs Group, for our client Mphasis, I work on VERINUM, building role-based dashboards, access control, the Evidence Graph and database-backed financial metrics. Before that I built an LMS portal for SSSIT Computer Education, and I’ve led academic and placement platforms from idea to production.';
 
 const PROJECTS = [
   {
     id: 'verinum',
     name: 'VERINUM',
     status: 'Work in progress',
-    text: 'AI-powered financial audit workspace at Mphasis, with role-based dashboards, RBAC and an Evidence Graph for traceable audits.',
+    text: 'AI-powered financial audit workspace for our client Mphasis, with role-based dashboards, RBAC and an Evidence Graph for traceable audits.',
     details: [
       'User flows and role-based dashboards for each organizational role.',
       'Authentication, authorization and role-based access control.',
@@ -84,7 +84,7 @@ const PROJECTS = [
     status: 'Work finished',
     text: 'Full-stack exam system for students and administrators with timed assessments and automatic results.',
     details: ['Timed assessments with secure sign-in.', 'Automatic evaluation and result generation.'],
-    tags: ['Django MVT', 'PostgreSQL', 'HTML', 'CSS', 'JavaScript'],
+    tags: ['Django MVT', 'SQLite', 'HTML', 'CSS', 'JavaScript'],
   },
 ];
 
@@ -114,9 +114,9 @@ const EXPERIENCE = [
   },
   {
     period: 'Apr 2025 - Present',
-    company: 'Mphasis',
+    company: 'Synycs Group (Client: Mphasis)',
     role: 'AI Developer',
-    text: 'Contributing to VERINUM, an AI-powered financial audit workspace, in a 10-member team. Building role-based dashboards, authentication and RBAC, the Evidence Graph interface and the Overall Stats dashboard with React, FastAPI, PostgreSQL, Supabase and Neo4j.',
+    text: 'Contributing to VERINUM, an AI-powered financial audit workspace, in a 10-member team. Building role-based dashboards, authentication and RBAC, the Evidence Graph interface and the Overall Stats dashboard with React, FastAPI, PostgreSQL, Supabase and Neo4j. Also built chatbots with LangChain and RAG, trained models in PyTorch and Keras, and fine-tuned Qwen 3.6 with LoRA.',
   },
 ];
 
